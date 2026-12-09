@@ -1,0 +1,12 @@
+{
+  "name": "todo-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "node --check src/app.js && node --check src/server.js",
+    "test": "node --test",
+    "build": "node -e \"require('node:fs').cpSync('src', 'dist', { recursive: true })\""
+  },
+  "engines": { "node": ">=22" }
+}
